@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Параметры квартиры — РемонтПро</title>
+  <link rel="icon" href="img/mark.svg">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/rates.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/calculator.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container topbar d-flex justify-content-between">
+      <a class="brand d-flex align-items-center" href="index.html">
+        <img src="img/mark.svg" alt="" width="40" height="40">
+        РемонтПро
+      </a>
+      <nav class="nav" aria-label="Главное меню">
+        <a href="index.html">Главная</a>
+        <a href="calculator.html" aria-current="page">Калькулятор</a>
+        <a href="prices.html">Услуги и цены</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container calculator">
+    <div class="intro">
+      <div class="steps">
+        <strong>Шаг 1 из 3</strong>
+        <ol>
+          <li aria-current="step">Параметры</li>
+          <li>Работы</li>
+          <li>Смета</li>
+        </ol>
+      </div>
+      <h1>Параметры квартиры</h1>
+      <p>Укажите данные квартиры для предварительной сметы.</p>
+    </div>
+
+    <div class="workspace">
+      <form id="parameters" class="panel" novalidate autocomplete="off">
+        <div class="pair">
+          <div class="field">
+            <label for="area">Площадь квартиры</label>
+            <div class="area-box">
+              <input id="area" class="form-control" inputmode="decimal" required
+                     placeholder="10–300" aria-describedby="area-error">
+              <span>м²</span>
+            </div>
+            <p class="error" id="area-error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="rooms">Комнаты</label>
+            <select id="rooms" class="form-select" required aria-describedby="rooms-error">
+              <option value="">Выбрать</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>6</option>
+              <option>7</option>
+              <option>8</option>
+            </select>
+            <p class="error" id="rooms-error" role="alert"></p>
+          </div>
+        </div>
+        <fieldset>
+          <legend>Тип жилья</legend>
+          <div class="pair">
+            <label class="choice">
+              <input type="radio" class="form-check-input" name="housing" value="new"
+                     required aria-describedby="housing-error">
+              Новостройка
+            </label>
+            <label class="choice">
+              <input type="radio" class="form-check-input" name="housing" value="old"
+                     aria-describedby="housing-error">
+              Вторичное
+            </label>
+          </div>
+          <p class="error" id="housing-error" role="alert"></p>
+        </fieldset>
+        <div class="field">
+          <label for="repair">Вид ремонта</label>
+          <select id="repair" class="form-select" required aria-describedby="repair-error">
+            <option value="">Выберите вид ремонта</option>
+          </select>
+          <p class="error" id="repair-error" role="alert"></p>
+        </div>
+        <hr>
+        <div class="actions d-flex justify-content-between">
+          <a class="btn back" href="index.html">Назад</a>
+          <button type="submit" class="btn forward">Далее</button>
+        </div>
+      </form>
+      <aside class="explain">
+        <h2><img src="img/rooms.svg" alt="" width="26" height="26">Как считаем</h2>
+        <p>Площадь и число комнат определяют объёмы. Вид ремонта задаёт стоимость единицы работы.</p>
+        <hr>
+        <p>В смету входят только выбранные работы. Материалы в расчёт не включены.</p>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

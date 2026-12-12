@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Услуги и цены — РемонтПро</title>
+  <link rel="icon" href="img/mark.svg">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/rates.js"></script>
+  <script defer src="js/prices.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container topbar d-flex justify-content-between">
+      <a class="brand d-flex align-items-center" href="index.html">
+        <img src="img/mark.svg" alt="" width="40" height="40">
+        РемонтПро
+      </a>
+      <nav class="nav" aria-label="Главное меню">
+        <a href="index.html">Главная</a>
+        <a href="calculator.html">Калькулятор</a>
+        <a href="prices.html" aria-current="page">Услуги и цены</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container prices">
+    <div class="intro">
+      <h1>Услуги и цены</h1>
+      <p>Демонстрационные расценки за единицу работы. Материалы в стоимость не входят.</p>
+      <a class="btn forward" href="calculator.html">К калькулятору</a>
+    </div>
+
+    <div class="panel catalog">
+      <table aria-label="Расценки по видам ремонта">
+        <thead>
+          <tr id="price-head"><th>Работа</th><th>Единица</th></tr>
+        </thead>
+        <tbody id="price-list"></tbody>
+      </table>
+    </div>
+
+    <p class="notice">
+      Смета включает только работы, без материалов. Тарифы и формулы объёмов учебные.
+      Профессиональные строительные нормативы не применяются.
+    </p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Выбор ремонтных работ — РемонтПро</title>
+  <link rel="icon" href="img/mark.svg">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/rates.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/works.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container topbar d-flex justify-content-between">
+      <a class="brand d-flex align-items-center" href="index.html">
+        <img src="img/mark.svg" alt="" width="40" height="40">
+        РемонтПро
+      </a>
+      <nav class="nav" aria-label="Главное меню">
+        <a href="index.html">Главная</a>
+        <a href="calculator.html" aria-current="page">Калькулятор</a>
+        <a href="prices.html">Услуги и цены</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container works">
+    <div class="intro">
+      <div class="steps">
+        <strong>Шаг 2 из 3</strong>
+        <ol>
+          <li>Параметры</li>
+          <li aria-current="step">Работы</li>
+          <li>Смета</li>
+        </ol>
+      </div>
+      <h1>Выбор ремонтных работ</h1>
+      <p>Отметьте хотя бы одну работу. Указаны ставки для <span id="repair-name"></span> ремонта.</p>
+    </div>
+
+    <div class="workspace">
+      <form id="works" class="panel" autocomplete="off">
+        <div id="work-list" role="group" aria-label="Ремонтные работы" aria-describedby="works-error"></div>
+        <p class="error" id="works-error" role="alert"></p>
+        <p class="notice">
+          Смета включает только работы, без материалов. Тарифы и формулы объёмов учебные.
+          Профессиональные строительные нормативы не применяются.
+        </p>
+        <div class="actions d-flex justify-content-between">
+          <a class="btn back" href="calculator.html">Назад</a>
+          <button type="submit" class="btn forward">Рассчитать</button>
+        </div>
+      </form>
+      <aside class="summary">
+        <h2>Ваша квартира</h2>
+        <dl>
+          <div><dt>Площадь</dt><dd id="flat-area"></dd></div>
+          <div><dt>Комнаты</dt><dd id="flat-rooms"></dd></div>
+          <div><dt>Тип жилья</dt><dd id="flat-housing"></dd></div>
+          <div><dt>Вид ремонта</dt><dd id="flat-repair"></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

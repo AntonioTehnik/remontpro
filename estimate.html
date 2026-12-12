@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Предварительная смета — РемонтПро</title>
+  <link rel="icon" href="img/mark.svg">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/rates.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/estimate.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container topbar d-flex justify-content-between">
+      <a class="brand d-flex align-items-center" href="index.html">
+        <img src="img/mark.svg" alt="" width="40" height="40">
+        РемонтПро
+      </a>
+      <nav class="nav" aria-label="Главное меню">
+        <a href="index.html">Главная</a>
+        <a href="calculator.html" aria-current="page">Калькулятор</a>
+        <a href="prices.html">Услуги и цены</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container estimate">
+    <div class="intro">
+      <div class="steps">
+        <strong>Шаг 3 из 3</strong>
+        <ol>
+          <li>Параметры</li>
+          <li>Работы</li>
+          <li aria-current="step">Смета</li>
+        </ol>
+      </div>
+      <h1>Предварительная смета</h1>
+      <p>Стоимость выбранных работ для вашей квартиры.</p>
+    </div>
+
+    <div class="workspace">
+      <div class="bill">
+        <div class="total">
+          Итого за работы
+          <strong id="total"></strong>
+        </div>
+        <section class="panel">
+          <h2>Расчёт по работам</h2>
+          <table class="breakdown" aria-label="Стоимость выбранных работ">
+            <thead>
+              <tr><th>Работа</th><th>Объём</th><th>Ставка</th><th>Сумма</th></tr>
+            </thead>
+            <tbody id="lines"></tbody>
+          </table>
+          <p class="notice">
+            Смета включает только работы, без материалов. Тарифы и формулы объёмов учебные.
+            Профессиональные строительные нормативы не применяются.
+          </p>
+          <div class="actions d-flex justify-content-between">
+            <a class="btn back" href="works.html">Назад</a>
+            <button id="reset" type="button" class="btn restart">Начать заново</button>
+          </div>
+        </section>
+      </div>
+      <aside class="summary">
+        <h2>Ваша квартира</h2>
+        <dl>
+          <div><dt>Площадь</dt><dd id="flat-area"></dd></div>
+          <div><dt>Комнаты</dt><dd id="flat-rooms"></dd></div>
+          <div><dt>Тип жилья</dt><dd id="flat-housing"></dd></div>
+          <div><dt>Вид ремонта</dt><dd id="flat-repair"></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
